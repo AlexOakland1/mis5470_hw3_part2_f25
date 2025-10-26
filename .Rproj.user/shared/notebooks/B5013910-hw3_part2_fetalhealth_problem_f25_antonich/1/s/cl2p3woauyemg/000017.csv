@@ -1,0 +1,5 @@
+"0","# accuracy"
+"0","augment(tree1_fit, new_data = fetal_health_train) %>%"
+"0","  yardstick::accuracy(truth = b_fetal_health,"
+"0","                      estimate = .pred_class,"
+"0","                      event_level = ""second"")"

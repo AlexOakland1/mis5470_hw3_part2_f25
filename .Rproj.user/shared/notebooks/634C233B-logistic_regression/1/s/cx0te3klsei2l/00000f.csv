@@ -1,0 +1,7 @@
+"0","predictions_train %>% "
+"0","  group_by(.pred_class) %>% "
+"0","  summarize("
+"0","    min_prob = min(.pred_Yes),"
+"0","    max_prob = max(.pred_Yes),"
+"0","    num_cases = n()"
+"0","  )"

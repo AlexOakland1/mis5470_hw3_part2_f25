@@ -1,0 +1,3 @@
+"0","default_wf <- workflow() %>% "
+"0","  add_recipe(rec_basic) %>% "
+"0","  add_model(glm_spec)"

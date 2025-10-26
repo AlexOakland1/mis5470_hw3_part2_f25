@@ -1,0 +1,3 @@
+"0","set.seed(259)"
+"0","fetal_health_folds <- vfold_cv(fetal_health_train, v = 5)"
+"0","ctrl_preds <- control_resamples(save_pred = TRUE, save_workflow = TRUE)"

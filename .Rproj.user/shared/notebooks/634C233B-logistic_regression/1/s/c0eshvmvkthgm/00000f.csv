@@ -1,0 +1,2 @@
+"0","ggplot(data=Default) + "
+"0","  geom_point(aes(x=balance, y=income, colour=default, shape=default))"

@@ -1,0 +1,4 @@
+"0","wf_1 <- workflow() %>%"
+"0","  add_recipe(recipe_1) %>%"
+"0","  add_model(glm_spec)"
+"0",""

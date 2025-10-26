@@ -1,0 +1,4 @@
+"0","glm1_results <- data.frame(default = default_train$default01,"
+"0","                       balance = default_train$balance,"
+"0","                       fitted = glm1$fitted.values)"
+"0",""

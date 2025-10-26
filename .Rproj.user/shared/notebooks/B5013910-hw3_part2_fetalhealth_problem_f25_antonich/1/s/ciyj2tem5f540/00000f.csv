@@ -1,0 +1,2 @@
+"0"," fetal_health_long <- fetal_health_train |> "
+"0","   pivot_longer(1:8 ,names_to = ""predictor"", values_to = ""values"")"

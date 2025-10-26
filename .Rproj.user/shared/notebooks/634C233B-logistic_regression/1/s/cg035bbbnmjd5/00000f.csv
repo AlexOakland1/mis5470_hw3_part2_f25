@@ -1,0 +1,3 @@
+"0","rec_basic <-"
+"0","  recipe(default ~ student + balance + income, data = default_train) %>%"
+"0","  step_dummy(all_nominal_predictors())"

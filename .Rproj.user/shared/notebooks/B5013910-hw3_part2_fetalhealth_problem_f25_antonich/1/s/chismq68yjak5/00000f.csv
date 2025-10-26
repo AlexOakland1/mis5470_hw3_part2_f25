@@ -1,0 +1,3 @@
+"0","fit_results_logreg1 <-"
+"0","  wf_1 %>%"
+"0","  fit_resamples(resamples = fetal_health_folds, control = ctrl_preds)"

@@ -1,0 +1,4 @@
+"0","# stats_tree1 <- bind_rows(stats_train_tree1, stats_test_tree1)"
+"0","# stats_tree1 |> "
+"0","#   select(.metric, .estimate, data) |> "
+"0","#   pivot_wider(names_from = ???, values_from = ???)"

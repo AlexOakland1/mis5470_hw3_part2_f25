@@ -1,0 +1,1 @@
+"0","ggplot(default_train) + geom_boxplot(aes(x=student, y=balance))"

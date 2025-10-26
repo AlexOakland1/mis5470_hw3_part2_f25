@@ -1,0 +1,6 @@
+"0","recipe_1 <-"
+"0","  recipe(b_fetal_health ~ abnormal_short_term_variability + accelerations + baseline.value + uterine_contractions,"
+"0","           data = fetal_health_train) %>%"
+"0","step_dummy(all_nominal_predictors())"
+"0",""
+"0",""

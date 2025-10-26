@@ -1,0 +1,2 @@
+"0","set.seed(2718)"
+"0","default_folds <- vfold_cv(default_train, v = 5)"

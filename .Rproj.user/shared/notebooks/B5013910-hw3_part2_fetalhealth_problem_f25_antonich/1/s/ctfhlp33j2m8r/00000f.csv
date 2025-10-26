@@ -1,0 +1,3 @@
+"0","rf_spec <- rand_forest() %>%"
+"0","  set_engine(""randomForest"", importance = TRUE, na.action = na.omit) %>%"
+"0","  set_mode(""classification"")"

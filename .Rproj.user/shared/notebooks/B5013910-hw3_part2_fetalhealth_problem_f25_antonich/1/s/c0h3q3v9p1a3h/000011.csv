@@ -1,0 +1,6 @@
+"0","fetal_health_long %>%"
+"0","  ggplot() +"
+"0","  geom_boxplot(aes(x=b_fetal_health, y=values)) +"
+"0","  facet_wrap(~predictor, scales = ""free"") +"
+"0","  ggtitle(""Box plots by predictor"") +"
+"0","  xlab(""Fetal health (0=normal)"")"

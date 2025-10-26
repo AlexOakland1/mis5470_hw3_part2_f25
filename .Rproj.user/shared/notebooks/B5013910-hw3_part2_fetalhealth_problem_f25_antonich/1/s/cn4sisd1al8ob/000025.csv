@@ -1,0 +1,3 @@
+"0",""
+"0","augment(rf_fit, new_data = fetal_health_train) %>%"
+"0","  yardstick::spec(truth = b_fetal_health, estimate = .pred_class)"

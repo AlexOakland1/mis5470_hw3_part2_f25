@@ -1,0 +1,8 @@
+"0","recipe_2 <-"
+"0","  recipe(b_fetal_health ~ ., "
+"0","           data = fetal_health_train)"
+"0",""
+"0","# Create your workflow object and add the recipe and model"
+"0","wf_2 <- workflow() %>%"
+"0","  add_recipe(recipe_2) %>%"
+"0","  add_model(glm_spec)"

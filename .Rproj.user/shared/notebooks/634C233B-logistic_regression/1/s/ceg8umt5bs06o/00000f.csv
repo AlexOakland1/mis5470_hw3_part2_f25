@@ -1,0 +1,2 @@
+"0","ggplot(data=data.frame(Actual=Default$default01, Predicted=lm_1$fitted.values), "
+"0","       aes(y=Actual, x=Predicted)) + geom_point() + geom_smooth(method=""lm"")"

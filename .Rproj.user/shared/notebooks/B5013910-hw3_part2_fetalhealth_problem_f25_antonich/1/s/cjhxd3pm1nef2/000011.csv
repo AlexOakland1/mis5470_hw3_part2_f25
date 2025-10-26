@@ -1,0 +1,3 @@
+"0","tree1_fit %>%"
+"0","  extract_fit_engine() %>%"
+"0","  rpart.plot(tweak = 1.2)"

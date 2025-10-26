@@ -1,0 +1,2 @@
+"0","augment(rf_fit, new_data = fetal_health_test) %>%"
+"0","  yardstick::accuracy(truth = b_fetal_health, estimate = .pred_class)"

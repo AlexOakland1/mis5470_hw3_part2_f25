@@ -1,0 +1,4 @@
+"0","tree_spec <- decision_tree() %>%"
+"0","  set_engine(""rpart"") %>% "
+"0","  set_mode(""classification"")"
+"0",""

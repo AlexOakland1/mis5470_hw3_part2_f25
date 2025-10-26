@@ -1,0 +1,5 @@
+"0","tree1_fit <- fit(tree_spec, b_fetal_health ~  "
+"0","           accelerations + "
+"0","           baseline.value +"
+"0","           histogram_median + +"
+"0","           uterine_contractions, data = fetal_health_train)"
